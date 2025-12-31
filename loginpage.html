@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login form</title>
+</head>
+<style>
+    body{
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        margin-top: 9%;
+        background-color: rgb(66, 92, 94);
+    }
+    div{
+        height: 450px;
+        width: 40%;
+        border: 2px solid black;
+        border-radius: 30px;
+        background-color: rgb(117, 117, 244);
+    }
+    h1{
+        text-align: center;
+        font-size: 40px;
+    }
+    form{
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+    }
+    input{
+        margin-top: 10px;
+        font-size: 18px;
+        border-radius: 20px;
+        padding-left: 13px;
+        border: 5px solid ;
+    }
+    button{
+        font-size: 40px;
+        border-radius: 30px;
+    }
+    /* form:hover{ 
+        visibility: hidden;
+    }
+</style> */
+<body>
+    <div class="login">
+        <h1>sign in</h1>
+        <form>
+            <input type="text" name="uname" id="uname" placeholder="username" required><br>
+            <input type="password" name="pass" id="pass" placeholder="Password" required> <br>
+            <span> <input type="radio" name="remember" id="remember">Remember me </span>
+             <h3><a href="#">forget Password</a></h3> <br>
+             <button type="submit">Login</button>
+             <h3>Don't have an account? <a href="#">Register here</a></h3>
+        </form>
+    </div>
+</body>
+</html>
